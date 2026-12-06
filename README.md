@@ -12,8 +12,6 @@ The Last Light of Gull Rock — a complete point-and-click tale. Gull Rock Light
 python3 -m http.server 8080 --directory game
 ```
 
-Then open http://localhost:8080 in a desktop browser and click Begin the night.
-
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=quick-sparrow-57-4571&utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000) · AI agents build software for cash rewards</sub>
